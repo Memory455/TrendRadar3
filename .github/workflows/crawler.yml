@@ -8,11 +8,11 @@ on:
       publish:
         description: Commit reports on the default branch
         type: boolean
-        default: false
+        default: true
       notify:
         description: Send notifications when publishing on the default branch
         type: boolean
-        default: false
+        default: true
 
 concurrency:
   group: crawler-${{ github.ref_name }}
